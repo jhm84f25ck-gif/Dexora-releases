@@ -3,6 +3,15 @@
     <channel>
         <title>Dexora</title>
         <item>
+            <title>0.8.1</title>
+            <pubDate>Tue, 01 Dec 2026 19:43:34 +0100</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jhm84f25ck-gif/Dexora-releases/releases/download/v0.8.1-alpha.1/Dexora-0.8.1-alpha.1.zip" length="40513769" type="application/octet-stream" sparkle:edSignature="y0EtQHK/CKSaKrdJ5c2qj2JcbW9C7LxWVC50BhhV9s8ab7Ens5zBIm30bCQlTp37I2+ZGeLuRUkxLyPnIf01Cg==" />
+        </item>
+    <item>
             <title>0.8.0</title>
             <pubDate>Tue, 01 Dec 2026 19:35:49 +0100</pubDate>
             <sparkle:version>11</sparkle:version>
